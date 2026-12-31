@@ -1,0 +1,69 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: Active Directory Red Team & CRTP Notes
+  structure:
+    - type: section
+      key: section-quick-reference
+      title: Quick Reference
+      path: quick-reference
+      default: true
+      children:
+        - type: space
+          key: space-quick-reference
+          title: Quick Reference
+          path: quick-reference
+          default: true
+          content:
+            directory: ./quick-reference
+
+    - type: section
+      key: section-active-directory
+      title: Active Directory
+      path: active-directory
+      children:
+        - type: space
+          key: space-ad-recon
+          title: Recon
+          path: recon
+          default: true
+          content:
+            directory: ./active-directory/recon
+        - type: space
+          key: space-ad-movement
+          title: Movement
+          path: movement
+          content:
+            directory: ./active-directory/movement
+        - type: space
+          key: space-ad-persistence
+          title: Persistence
+          path: persistence
+          content:
+            directory: ./active-directory/persistence
+
+    - type: section
+      key: section-defense-and-opsec
+      title: Defense & OPSEC
+      path: defense-and-opsec
+      children:
+        - type: space
+          key: space-defense-and-opsec
+          title: Defense & OPSEC
+          path: defense-and-opsec
+          default: true
+          content:
+            directory: ./defense-and-opsec
+
+    - type: section
+      key: section-cheatsheets
+      title: Tool Cheatsheets
+      path: cheatsheets
+      children:
+        - type: space
+          key: space-cheatsheets
+          title: Tool Cheatsheets
+          path: cheatsheets
+          default: true
+          content:
+            directory: ./cheatsheets
